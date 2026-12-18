@@ -7,8 +7,6 @@ When a hot lead has not been reached, an alert is raised.
 It is modelled on a real problem in sales and marketing: connecting lead data, call outcomes and
 follow-up speed. **All data in this project is fake.** No customer data is used anywhere.
 
-Built with AI assistance (Claude).
-
 ## How it works
 
 ```mermaid
